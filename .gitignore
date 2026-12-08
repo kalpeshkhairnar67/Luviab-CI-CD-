@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.production.example
+**/node_modules/
+**/target/
+**/dist/
+**/build/
+**/.git/
+**/uploads/
+*.log
+.idea/
+.vscode/
